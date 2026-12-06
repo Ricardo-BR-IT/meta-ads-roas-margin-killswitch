@@ -1,0 +1,27 @@
+{
+  "slug": "meta-ads-roas-margin-killswitch",
+  "name": "Meta-Ads-ROAS-Margin-Killswitch",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • AdTech FinOps",
+  "pitch_summary": "Automatically pauses Meta Ad Sets in real-time when the net-margin (Revenue minus COGS, Shipping, and Ad Spend) drops below a pre-set threshold, preventing daily budget bleed and ensuring a minimum 20% net-profit floor on every campaign.",
+  "price_display": "R$ 499,90/mês",
+  "actions": [
+    "sync_cogs_and_shipping_data",
+    "monitor_realtime_net_margin",
+    "execute_emergency_ad_pause"
+  ],
+  "sample_payload": {
+    "ad_account_id": "act_123456789",
+    "min_net_margin_percentage": 0.2,
+    "cogs_per_unit": 45.5,
+    "avg_shipping_cost": 12.0,
+    "webhook_secret": "sha256_hash_string",
+    "enable_auto_restart": false
+  },
+  "scopes": [
+    "ads_read",
+    "ads_management",
+    "business_management"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ28tbsl5u2aWo5bZ9N00X"
+}
